@@ -140,3 +140,7 @@ http://181.78.12.119:16123/play/ch75/index.m3u8
 http://181.78.12.119:16123/play/ch80/index.m3u8
 #EXTINF:-1  group-title="SD CHANNEL",ESPN 4
 http://181.78.12.119:16123/play/ch90/index.m3u8
+#EXTINF:-1  group-title="SD CHANNEL",TNT SERIES
+http://181.78.12.119:16123/play/ch201/index.m3u8
+#EXTINF:-1  group-title="SD CHANNEL",TOONCAST
+http://181.78.12.119:16123/play/ch203/index.m3u8
